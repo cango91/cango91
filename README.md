@@ -18,7 +18,7 @@ Former physician (M.D.) and former artisanal full-stack developer. Three years a
 
 `Zig` · `Rust` · `Python` · `TypeScript` · `Kotlin` · `C#` · `SQL` · `Local LLMs (MLX)` · `Vanilla HTML/CSS/JS`
 
-*(Removed `Slack` and `Zoom` from this section. Progress.)*
+*(Removed `Slack` and `Zoom` from this section. Singularity is definitely nearer.)*
 
 ### Links
 
