@@ -7,7 +7,7 @@ Former physician (M.D.) and former artisanal full-stack developer. Three years a
 - [**ddalcu/mlx-serve#1712**](https://github.com/ddalcu/mlx-serve/pull/1712): Hit a token-splitting bug in local Qwen4 responses where quoting `</think>` closed reasoning early. Sent my coding agent into the Zig serving layer, went a few rounds with `Eyeball-Bot` and `MLXServe-PRBot`, consolidated three streaming handlers into a single `AtomicStream`, and verified stream vs. non-stream byte equality on an M3 Max across OpenAI, Anthropic, and Responses APIs.
 - [**Detracktor**](https://github.com/cango91/Detracktor) ([Google Play](https://play.google.com/store/apps/details?id=com.gologlu.detracktor)): Privacy-focused Android app in Kotlin that strips tracking parameters from shared URLs on demand.
 - [**file-bundle**](https://github.com/cango91/file-bundle): Small Rust CLI that bundles glob-matched files into a single text payload for LLM context windows.
-- [**can.göloğlu.com**](https://can.xn--glolu-jua30a.com): Replaced my old React portfolio with plain HTML, CSS, and JS that fits its initial payload inside a single 14 kB TCP Initial Window (~10 kB gzip), with a deferred 2D canvas background.
+- [**can.göloğlu.com**](https://can.xn--glolu-jua30a.com): Replaced my old React portfolio with plain HTML, CSS, and JS that fits its initial payload inside a single 14 kB TCP Initial Window (~12 kB gzip), with a deferred 2D canvas background.
 
 ### Earlier work
 
